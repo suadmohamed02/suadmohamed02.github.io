@@ -110,6 +110,15 @@ footer = ""
 # ── Published stories: give them a url and they link out ────
 
 [[work]]
+title = "Flock cameras emerge as key issue in Emeryville City Council race."
+description = "Flock automated license plate readers have become a key issue for Bay Area voters in the November election, with city council candidates divided on the issue in Emeryville as well as in Richmond, Oakland and El Cerrito."
+url = "https://emeryvilletoday.com/2026/10/30/flock-cameras-emerge-as-key-issue-in-emeryville-city-council-race/"
+image = ""
+date = "October 2026"
+category = "Emeryville Today"
+outlet = ""
+
+[[work]]
 title = "Photojournalism Assignment"
 description = "Photo assignment from UC Berkeley Journalism School."
 date = "September 2026"
@@ -124,6 +133,14 @@ photos = [
   "media/photo-assignment/moment.jpg | Moment",
   "media/photo-assignment/framing.jpg | Framing",
 ]
+[[work]]
+title = "Five vie for three seats on Emery Unified School District board"
+description = "Emery Unified District Board Candidates Story for Emeryville Today"
+url = "https://emeryvilletoday.com/2026/10/31/five-vie-for-three-seats-on-emery-unified-school-board/"
+image = "screenshots/schoolboard.png"
+date = "October 2026"
+category = "Emeryville Today"
+outlet = ""
 # This one has no image on purpose — the site still handles it gracefully.
 
 
