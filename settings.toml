@@ -119,6 +119,15 @@ category = "Emeryville Today"
 outlet = ""
 
 [[work]]
+title = "Election Day coverage: Reporting all day from Emeryville polls"
+description = "Emeryville voters woke up to a dreary Election Day forecast, but the rain did not dampen the spirt of those who decided to vote the old-fashioned way - in person."
+url = "https://emeryvilletoday.com/2026/11/03/election-day-coverage-reporting-all-day-from-emeryville-polls/"
+image = ""
+date = "November 2026"
+category = "Emeryville Today"
+outlet = ""
+
+[[work]]
 title = "Emeryville welcomes the holidays with tree-lighting and parade"
 description = "The streets of Emeryville on Friday afternoon as families rode alongside Santa Claus and the West Grand Brass Band in the city’s annual holiday parade."
 url = "https://emeryvilletoday.com/2026/12/06/emeryville-welcomes-the-holidays-with-tree-lighting-and-parade/"
@@ -126,6 +135,7 @@ image = ""
 date = "December 2026"
 category = "Emeryville Today"
 outlet = ""
+
 
 [[work]]
 title = "Seeking Refuge Beyond Home"
