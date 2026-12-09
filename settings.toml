@@ -119,6 +119,24 @@ category = "Emeryville Today"
 outlet = ""
 
 [[work]]
+title = "Emeryville welcomes the holidays with tree-lighting and parade"
+description = "The streets of Emeryville on Friday afternoon as families rode alongside Santa Claus and the West Grand Brass Band in the city’s annual holiday parade."
+url = "https://emeryvilletoday.com/2026/12/06/emeryville-welcomes-the-holidays-with-tree-lighting-and-parade/"
+image = ""
+date = "December 2026"
+category = "Emeryville Today"
+outlet = ""
+
+[[work]]
+title = "Seeking Refuge Beyond Home"
+description = "An exploration of the Maya Mam community's journey from Guatemala to Oakland"
+url = "https://isabellaamerino.github.io/maya-mam-community/"
+image = ""
+date = "December 2026"
+category = ""
+outlet = ""
+
+[[work]]
 title = "Photojournalism Assignment"
 description = "Photo assignment from UC Berkeley Journalism School."
 date = "September 2026"
@@ -133,14 +151,7 @@ photos = [
   "media/photo-assignment/moment.jpg | Moment",
   "media/photo-assignment/framing.jpg | Framing",
 ]
-[[work]]
-title = "Five vie for three seats on Emery Unified School District board"
-description = "Emery Unified District Board Candidates Story for Emeryville Today"
-url = "https://emeryvilletoday.com/2026/10/31/five-vie-for-three-seats-on-emery-unified-school-board/"
-image = "screenshots/schoolboard.png"
-date = "October 2026"
-category = "Emeryville Today"
-outlet = ""
+
 # This one has no image on purpose — the site still handles it gracefully.
 
 
